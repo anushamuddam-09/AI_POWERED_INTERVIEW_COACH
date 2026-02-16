@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ElevateAI - AI Powered Interview Coach
 
 > **Your Smart Interview Coach** - Master every interview with AI Precision
@@ -877,3 +878,8 @@ Built with ❤️ for ambitious professionals aiming to master interviews and ad
 **Last Updated**: February 13, 2026
 **Version**: 1.0.0
 **Status**: Production Ready ✅
+=======
+# AI_POWERED_INTERVIEW_COACH
+AI-powered interview coaching platform built with React, Node.js, and MongoDB that simulates real interviews, evaluates responses, and provides performance analytics to help users improve their interview skills.
+>>>>>>> 6d06f8636e1febdab48ba472f43d4a1e9b20b5fa
+"# Ai_Powered_Interview_Coach_ElevateAi" 
